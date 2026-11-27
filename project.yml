@@ -1,0 +1,105 @@
+name: Guiwu
+
+options:
+  bundleIdPrefix: com.karl
+  developmentLanguage: zh-Hans
+  deploymentTarget:
+    macOS: "14.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    MARKETING_VERSION: "0.3.1"
+    CURRENT_PROJECT_VERSION: "5"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: 235RU2HLL4
+    GUIWU_APP_GROUP: 235RU2HLL4.com.karl.guiwu.shared
+
+targets:
+  GuiwuMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: GuiwuMac
+      - path: Shared
+    info:
+      path: GuiwuMac/Info.plist
+      properties:
+        CFBundleDisplayName: 物日
+        CFBundleName: 物日
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.lifestyle
+        NSHumanReadableCopyright: ""
+        GuiwuAppGroupIdentifier: $(GUIWU_APP_GROUP)
+        CFBundleURLTypes:
+          - CFBundleURLName: com.karl.guiwu.item
+            CFBundleURLSchemes:
+              - guiwu
+    entitlements:
+      path: GuiwuMac/GuiwuMac.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.application-groups:
+          - $(GUIWU_APP_GROUP)
+        com.apple.security.files.user-selected.read-write: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.karl.guiwu
+        PRODUCT_NAME: 物日
+        GENERATE_INFOPLIST_FILE: false
+    dependencies:
+      - target: GuiwuWidget
+        embed: true
+
+  GuiwuWidget:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: GuiwuWidget
+      - path: Shared
+    info:
+      path: GuiwuWidget/Info.plist
+      properties:
+        CFBundleDisplayName: 物日组件
+        CFBundleName: GuiwuWidget
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        GuiwuAppGroupIdentifier: $(GUIWU_APP_GROUP)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: GuiwuWidget/GuiwuWidget.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.application-groups:
+          - $(GUIWU_APP_GROUP)
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.karl.guiwu.widget
+        PRODUCT_NAME: GuiwuWidget
+        GENERATE_INFOPLIST_FILE: false
+        SKIP_INSTALL: true
+        APPLICATION_EXTENSION_API_ONLY: true
+
+  GuiwuTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: GuiwuTests
+      - path: Shared
+      - path: GuiwuMac/ItemsStore.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.karl.guiwu.tests
+        CODE_SIGNING_ALLOWED: false
+
+schemes:
+  Guiwu:
+    build:
+      targets:
+        GuiwuMac: all
+    test:
+      targets:
+        - GuiwuTests

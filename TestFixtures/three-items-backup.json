@@ -1,0 +1,20 @@
+[
+  {
+    "id" : "7BB4F618-FED0-42FA-966D-C6A2B94A7474",
+    "name" : "验收耳机已编辑",
+    "priceInCents" : 24690,
+    "purchaseDate" : "2026-08-27T09:11:08Z"
+  },
+  {
+    "id" : "1BE2B14B-11E9-4E64-B5B4-F900878DDEAC",
+    "name" : "验收鼠标",
+    "priceInCents" : 10000,
+    "purchaseDate" : "2026-08-27T09:08:37Z"
+  },
+  {
+    "id" : "801A7ACE-E7EF-4236-9843-99FA93CF8EE0",
+    "name" : "MacbookPro",
+    "priceInCents" : 500000,
+    "purchaseDate" : "2025-10-17T08:34:08Z"
+  }
+]

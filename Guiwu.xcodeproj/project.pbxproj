@@ -1,0 +1,659 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0347CDD9F583C5115C17E631 /* GuiwuApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5228061FDE15A22CD068E4 /* GuiwuApp.swift */; };
+		07657E7072446E98686F8740 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841617DB81B16C3DCDD9DF43 /* Item.swift */; };
+		0D49501993331B7B0B270D2D /* ElectronicIconPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6983EBB5EE5112FAEDFCFFAA /* ElectronicIconPickerView.swift */; };
+		11F3622F3F16968DEEF23068 /* GuiwuWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED531858172169F0932E9EC2 /* GuiwuWidgetBundle.swift */; };
+		122C929466C06FCA9C16B35F /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2614D48E21DE38C9361FBAE8 /* AppGroup.swift */; };
+		165A465BB1FFFCC00A7CC579 /* GuiwuFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A82006BF6F1F2F13EE9F8920 /* GuiwuFormatting.swift */; };
+		18C5B0BB3EE7885A1974A958 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841617DB81B16C3DCDD9DF43 /* Item.swift */; };
+		1ABF7F72A1F433E2CFDD3100 /* ImageDataProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9538BF18FA872B09D79489EF /* ImageDataProcessor.swift */; };
+		1C4CADAB3DBCD561CD10C2B6 /* CostCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987FB57B54C0D640D5AEB189 /* CostCalculator.swift */; };
+		1D84B2415031D4FDA3E66EDB /* CardConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8461D2F8D463E0F0FC6B1CA5 /* CardConfiguration.swift */; };
+		2E77075FA0D84034833F4E8A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9EAFF013885EC2B477D12C /* ContentView.swift */; };
+		311F72A3EE6A4E30A77531A0 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2614D48E21DE38C9361FBAE8 /* AppGroup.swift */; };
+		3758F1D20F7CB99B8D4B3E6D /* ItemsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F693BA04145B1906AF0AFB7E /* ItemsStoreTests.swift */; };
+		403BAB4927D23E8505E76CC5 /* ItemsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AD0BA159CBCDDA29E38503E /* ItemsStore.swift */; };
+		4DADAB71BA471A260B92465E /* WidgetContentResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5040C341B13C38C94B2EF900 /* WidgetContentResolver.swift */; };
+		4DD4267641437BA3B039BCE8 /* WidgetSelectionStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76528079796B9D2417EE3C0C /* WidgetSelectionStoreTests.swift */; };
+		4E0D9F66046B7552EEB32E2D /* WidgetContentResolverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D53C32754EB3A981DA0916B /* WidgetContentResolverTests.swift */; };
+		584B8CBBB92B9A2F18DC62FF /* GuiwuFormattingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C124F54732D16CD65F42D1B /* GuiwuFormattingTests.swift */; };
+		5B224CB4B63D2D6A4B1DB719 /* ItemPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2145F9FABBE5F1DD33B3F8C2 /* ItemPresentation.swift */; };
+		687DCBA10928B443E4AF0E1B /* WidgetCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC3760DA6CC7989462C150AE /* WidgetCards.swift */; };
+		6C394ACD34C65CA1D746424D /* ItemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E37E764DC0FAB3BDAD1E027 /* ItemRepository.swift */; };
+		6FE873FE2F3F21381F521DBA /* ItemPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2145F9FABBE5F1DD33B3F8C2 /* ItemPresentation.swift */; };
+		742A65AF74DA628344607E47 /* ItemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E37E764DC0FAB3BDAD1E027 /* ItemRepository.swift */; };
+		869C2CCE17AFB05C6D55ABC8 /* CostCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD283F84E5B33A47F6D1EF63 /* CostCalculatorTests.swift */; };
+		88250A8B976F4C560FB767B6 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841617DB81B16C3DCDD9DF43 /* Item.swift */; };
+		899F0108CBA1691B123AE1B2 /* GuiwuWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8623C03CC599AE4CD4985BE4 /* GuiwuWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9572D03603127FAC01C88DC2 /* ItemPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2145F9FABBE5F1DD33B3F8C2 /* ItemPresentation.swift */; };
+		97261FF89E824E5B29154490 /* GuiwuFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A82006BF6F1F2F13EE9F8920 /* GuiwuFormatting.swift */; };
+		97E3E1AEF0A9010A37C7D84F /* ItemRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4069FB87AB185142B3A0483 /* ItemRepositoryTests.swift */; };
+		97E98FC06F85272C5D0A45EE /* ItemsDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED99654F638D34A4E6168E5 /* ItemsDocument.swift */; };
+		A0B036208D3635A07192349D /* GuiwuFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A82006BF6F1F2F13EE9F8920 /* GuiwuFormatting.swift */; };
+		A1DD1E506EA459C32D8BCF95 /* GuiwuWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 932B3B9A059078FC866CD022 /* GuiwuWidget.swift */; };
+		A28B94F55023C61686092F22 /* WidgetContentResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5040C341B13C38C94B2EF900 /* WidgetContentResolver.swift */; };
+		A799DAE1B7EB74A130021395 /* ItemsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AD0BA159CBCDDA29E38503E /* ItemsStore.swift */; };
+		AC3C017391DAAA71AE78CBEB /* CostCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987FB57B54C0D640D5AEB189 /* CostCalculator.swift */; };
+		B292D93797D2537B2E787A0A /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A40246EA0C304E12A8E97AD7 /* ItemDetailView.swift */; };
+		C4DCCD7495A34FB4D08F405A /* ItemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E37E764DC0FAB3BDAD1E027 /* ItemRepository.swift */; };
+		CACAE5D524AAE4FE7FB988C3 /* WidgetSelectionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D77032D3C1BC3EA56C4E7BEA /* WidgetSelectionStore.swift */; };
+		CBB9B5AF68EF048013F596DF /* WidgetSelectionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D77032D3C1BC3EA56C4E7BEA /* WidgetSelectionStore.swift */; };
+		DB7AB28C3E800B485848B03B /* GuiwuDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E044AE67D80D9DD8F6DD7B /* GuiwuDesignSystem.swift */; };
+		DD3C3F45E336E0783D7D4173 /* ItemEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A8D0AFBA74579215DD4D1B /* ItemEditorView.swift */; };
+		E4D843C16F7A0D74DB2A0437 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C895CCB88945925CEA747370 /* StatisticsView.swift */; };
+		E7F9B18605868F744FA01D0A /* WidgetContentResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5040C341B13C38C94B2EF900 /* WidgetContentResolver.swift */; };
+		E8B7B8D93D4F9D2465F92EF5 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2614D48E21DE38C9361FBAE8 /* AppGroup.swift */; };
+		E8BA2DBBDF3939F250E69512 /* WidgetSelectionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D77032D3C1BC3EA56C4E7BEA /* WidgetSelectionStore.swift */; };
+		EF3497008E8E7BCE0BDE7DAD /* CostCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987FB57B54C0D640D5AEB189 /* CostCalculator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B787FEAC0028E48A486709B5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B76BBB6C7A0D0CAC6EC76BF7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DA0243633B4430EC736E168F;
+			remoteInfo = GuiwuWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FF1DB2AEA797AE65E98119D1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				899F0108CBA1691B123AE1B2 /* GuiwuWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1D53C32754EB3A981DA0916B /* WidgetContentResolverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetContentResolverTests.swift; sourceTree = "<group>"; };
+		2145F9FABBE5F1DD33B3F8C2 /* ItemPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemPresentation.swift; sourceTree = "<group>"; };
+		2614D48E21DE38C9361FBAE8 /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
+		3A04F9AD7222386363259B65 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3E37E764DC0FAB3BDAD1E027 /* ItemRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRepository.swift; sourceTree = "<group>"; };
+		4A9EAFF013885EC2B477D12C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4D5228061FDE15A22CD068E4 /* GuiwuApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuiwuApp.swift; sourceTree = "<group>"; };
+		5040C341B13C38C94B2EF900 /* WidgetContentResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetContentResolver.swift; sourceTree = "<group>"; };
+		6983EBB5EE5112FAEDFCFFAA /* ElectronicIconPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElectronicIconPickerView.swift; sourceTree = "<group>"; };
+		76528079796B9D2417EE3C0C /* WidgetSelectionStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSelectionStoreTests.swift; sourceTree = "<group>"; };
+		841617DB81B16C3DCDD9DF43 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		8461D2F8D463E0F0FC6B1CA5 /* CardConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardConfiguration.swift; sourceTree = "<group>"; };
+		8623C03CC599AE4CD4985BE4 /* GuiwuWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GuiwuWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		932B3B9A059078FC866CD022 /* GuiwuWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuiwuWidget.swift; sourceTree = "<group>"; };
+		9538BF18FA872B09D79489EF /* ImageDataProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageDataProcessor.swift; sourceTree = "<group>"; };
+		987FB57B54C0D640D5AEB189 /* CostCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CostCalculator.swift; sourceTree = "<group>"; };
+		9AD0BA159CBCDDA29E38503E /* ItemsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemsStore.swift; sourceTree = "<group>"; };
+		9C124F54732D16CD65F42D1B /* GuiwuFormattingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuiwuFormattingTests.swift; sourceTree = "<group>"; };
+		9ED99654F638D34A4E6168E5 /* ItemsDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemsDocument.swift; sourceTree = "<group>"; };
+		A2E3BF3710E29AE9490EE877 /* GuiwuMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GuiwuMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A40246EA0C304E12A8E97AD7 /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		A82006BF6F1F2F13EE9F8920 /* GuiwuFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuiwuFormatting.swift; sourceTree = "<group>"; };
+		AC3760DA6CC7989462C150AE /* WidgetCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetCards.swift; sourceTree = "<group>"; };
+		ADADE3FB5751083784412E88 /* GuiwuMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GuiwuMac.entitlements; sourceTree = "<group>"; };
+		C4069FB87AB185142B3A0483 /* ItemRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRepositoryTests.swift; sourceTree = "<group>"; };
+		C895CCB88945925CEA747370 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		CB261C7F1CB2D0A0C51E60E1 /* GuiwuWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GuiwuWidget.entitlements; sourceTree = "<group>"; };
+		CD283F84E5B33A47F6D1EF63 /* CostCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CostCalculatorTests.swift; sourceTree = "<group>"; };
+		D77032D3C1BC3EA56C4E7BEA /* WidgetSelectionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSelectionStore.swift; sourceTree = "<group>"; };
+		D9E044AE67D80D9DD8F6DD7B /* GuiwuDesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuiwuDesignSystem.swift; sourceTree = "<group>"; };
+		DA69672E74DBE1D8E26B16B1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		ED531858172169F0932E9EC2 /* GuiwuWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuiwuWidgetBundle.swift; sourceTree = "<group>"; };
+		F02966DAF92780BDD97D30AB /* GuiwuTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GuiwuTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F693BA04145B1906AF0AFB7E /* ItemsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemsStoreTests.swift; sourceTree = "<group>"; };
+		F8A8D0AFBA74579215DD4D1B /* ItemEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemEditorView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3CD604F6E140CB6101E3AE69 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2E3BF3710E29AE9490EE877 /* GuiwuMac.app */,
+				F02966DAF92780BDD97D30AB /* GuiwuTests.xctest */,
+				8623C03CC599AE4CD4985BE4 /* GuiwuWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		407EB1823C0388D84726C32F /* GuiwuTests */ = {
+			isa = PBXGroup;
+			children = (
+				CD283F84E5B33A47F6D1EF63 /* CostCalculatorTests.swift */,
+				9C124F54732D16CD65F42D1B /* GuiwuFormattingTests.swift */,
+				C4069FB87AB185142B3A0483 /* ItemRepositoryTests.swift */,
+				F693BA04145B1906AF0AFB7E /* ItemsStoreTests.swift */,
+				1D53C32754EB3A981DA0916B /* WidgetContentResolverTests.swift */,
+				76528079796B9D2417EE3C0C /* WidgetSelectionStoreTests.swift */,
+			);
+			path = GuiwuTests;
+			sourceTree = "<group>";
+		};
+		5846A1A0A28C70789F57B13F /* GuiwuWidget */ = {
+			isa = PBXGroup;
+			children = (
+				8461D2F8D463E0F0FC6B1CA5 /* CardConfiguration.swift */,
+				CB261C7F1CB2D0A0C51E60E1 /* GuiwuWidget.entitlements */,
+				932B3B9A059078FC866CD022 /* GuiwuWidget.swift */,
+				ED531858172169F0932E9EC2 /* GuiwuWidgetBundle.swift */,
+				DA69672E74DBE1D8E26B16B1 /* Info.plist */,
+				AC3760DA6CC7989462C150AE /* WidgetCards.swift */,
+			);
+			path = GuiwuWidget;
+			sourceTree = "<group>";
+		};
+		6A0CC0E06277459C75F479E9 = {
+			isa = PBXGroup;
+			children = (
+				709C163DD0F80F4A530D20B7 /* GuiwuMac */,
+				407EB1823C0388D84726C32F /* GuiwuTests */,
+				5846A1A0A28C70789F57B13F /* GuiwuWidget */,
+				E825A0F867B9A2A192FEB07D /* Shared */,
+				3CD604F6E140CB6101E3AE69 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		709C163DD0F80F4A530D20B7 /* GuiwuMac */ = {
+			isa = PBXGroup;
+			children = (
+				4A9EAFF013885EC2B477D12C /* ContentView.swift */,
+				6983EBB5EE5112FAEDFCFFAA /* ElectronicIconPickerView.swift */,
+				4D5228061FDE15A22CD068E4 /* GuiwuApp.swift */,
+				D9E044AE67D80D9DD8F6DD7B /* GuiwuDesignSystem.swift */,
+				ADADE3FB5751083784412E88 /* GuiwuMac.entitlements */,
+				9538BF18FA872B09D79489EF /* ImageDataProcessor.swift */,
+				3A04F9AD7222386363259B65 /* Info.plist */,
+				A40246EA0C304E12A8E97AD7 /* ItemDetailView.swift */,
+				F8A8D0AFBA74579215DD4D1B /* ItemEditorView.swift */,
+				9ED99654F638D34A4E6168E5 /* ItemsDocument.swift */,
+				9AD0BA159CBCDDA29E38503E /* ItemsStore.swift */,
+				C895CCB88945925CEA747370 /* StatisticsView.swift */,
+			);
+			path = GuiwuMac;
+			sourceTree = "<group>";
+		};
+		E825A0F867B9A2A192FEB07D /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2614D48E21DE38C9361FBAE8 /* AppGroup.swift */,
+				987FB57B54C0D640D5AEB189 /* CostCalculator.swift */,
+				A82006BF6F1F2F13EE9F8920 /* GuiwuFormatting.swift */,
+				841617DB81B16C3DCDD9DF43 /* Item.swift */,
+				2145F9FABBE5F1DD33B3F8C2 /* ItemPresentation.swift */,
+				3E37E764DC0FAB3BDAD1E027 /* ItemRepository.swift */,
+				5040C341B13C38C94B2EF900 /* WidgetContentResolver.swift */,
+				D77032D3C1BC3EA56C4E7BEA /* WidgetSelectionStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5EBABCDDD0306DA229E61E37 /* GuiwuTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 575E391AB7B2B1D92CF1BDFD /* Build configuration list for PBXNativeTarget "GuiwuTests" */;
+			buildPhases = (
+				FD3D417006A6077C3F2A36D5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuiwuTests;
+			packageProductDependencies = (
+			);
+			productName = GuiwuTests;
+			productReference = F02966DAF92780BDD97D30AB /* GuiwuTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C243D35BBF8841C5B97BC040 /* GuiwuMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A613A5E3D32829C8E8538A2 /* Build configuration list for PBXNativeTarget "GuiwuMac" */;
+			buildPhases = (
+				76861F1EFA463F231FBAE60E /* Sources */,
+				FF1DB2AEA797AE65E98119D1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9100F4F4264FEBD072944C07 /* PBXTargetDependency */,
+			);
+			name = GuiwuMac;
+			packageProductDependencies = (
+			);
+			productName = GuiwuMac;
+			productReference = A2E3BF3710E29AE9490EE877 /* GuiwuMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DA0243633B4430EC736E168F /* GuiwuWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE092EE34A125F96B0652629 /* Build configuration list for PBXNativeTarget "GuiwuWidget" */;
+			buildPhases = (
+				C9FF502A80DAE3538376079A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuiwuWidget;
+			packageProductDependencies = (
+			);
+			productName = GuiwuWidget;
+			productReference = 8623C03CC599AE4CD4985BE4 /* GuiwuWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B76BBB6C7A0D0CAC6EC76BF7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5EBABCDDD0306DA229E61E37 = {
+						DevelopmentTeam = 235RU2HLL4;
+						ProvisioningStyle = Automatic;
+					};
+					C243D35BBF8841C5B97BC040 = {
+						DevelopmentTeam = 235RU2HLL4;
+						ProvisioningStyle = Automatic;
+					};
+					DA0243633B4430EC736E168F = {
+						DevelopmentTeam = 235RU2HLL4;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0E1EDE04DCC3DF00205AA5C7 /* Build configuration list for PBXProject "Guiwu" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 6A0CC0E06277459C75F479E9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3CD604F6E140CB6101E3AE69 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C243D35BBF8841C5B97BC040 /* GuiwuMac */,
+				DA0243633B4430EC736E168F /* GuiwuWidget */,
+				5EBABCDDD0306DA229E61E37 /* GuiwuTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		76861F1EFA463F231FBAE60E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8B7B8D93D4F9D2465F92EF5 /* AppGroup.swift in Sources */,
+				2E77075FA0D84034833F4E8A /* ContentView.swift in Sources */,
+				EF3497008E8E7BCE0BDE7DAD /* CostCalculator.swift in Sources */,
+				0D49501993331B7B0B270D2D /* ElectronicIconPickerView.swift in Sources */,
+				0347CDD9F583C5115C17E631 /* GuiwuApp.swift in Sources */,
+				DB7AB28C3E800B485848B03B /* GuiwuDesignSystem.swift in Sources */,
+				165A465BB1FFFCC00A7CC579 /* GuiwuFormatting.swift in Sources */,
+				1ABF7F72A1F433E2CFDD3100 /* ImageDataProcessor.swift in Sources */,
+				18C5B0BB3EE7885A1974A958 /* Item.swift in Sources */,
+				B292D93797D2537B2E787A0A /* ItemDetailView.swift in Sources */,
+				DD3C3F45E336E0783D7D4173 /* ItemEditorView.swift in Sources */,
+				9572D03603127FAC01C88DC2 /* ItemPresentation.swift in Sources */,
+				C4DCCD7495A34FB4D08F405A /* ItemRepository.swift in Sources */,
+				97E98FC06F85272C5D0A45EE /* ItemsDocument.swift in Sources */,
+				403BAB4927D23E8505E76CC5 /* ItemsStore.swift in Sources */,
+				E4D843C16F7A0D74DB2A0437 /* StatisticsView.swift in Sources */,
+				A28B94F55023C61686092F22 /* WidgetContentResolver.swift in Sources */,
+				E8BA2DBBDF3939F250E69512 /* WidgetSelectionStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9FF502A80DAE3538376079A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				311F72A3EE6A4E30A77531A0 /* AppGroup.swift in Sources */,
+				1D84B2415031D4FDA3E66EDB /* CardConfiguration.swift in Sources */,
+				AC3C017391DAAA71AE78CBEB /* CostCalculator.swift in Sources */,
+				A0B036208D3635A07192349D /* GuiwuFormatting.swift in Sources */,
+				A1DD1E506EA459C32D8BCF95 /* GuiwuWidget.swift in Sources */,
+				11F3622F3F16968DEEF23068 /* GuiwuWidgetBundle.swift in Sources */,
+				88250A8B976F4C560FB767B6 /* Item.swift in Sources */,
+				6FE873FE2F3F21381F521DBA /* ItemPresentation.swift in Sources */,
+				6C394ACD34C65CA1D746424D /* ItemRepository.swift in Sources */,
+				687DCBA10928B443E4AF0E1B /* WidgetCards.swift in Sources */,
+				4DADAB71BA471A260B92465E /* WidgetContentResolver.swift in Sources */,
+				CACAE5D524AAE4FE7FB988C3 /* WidgetSelectionStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD3D417006A6077C3F2A36D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				122C929466C06FCA9C16B35F /* AppGroup.swift in Sources */,
+				1C4CADAB3DBCD561CD10C2B6 /* CostCalculator.swift in Sources */,
+				869C2CCE17AFB05C6D55ABC8 /* CostCalculatorTests.swift in Sources */,
+				97261FF89E824E5B29154490 /* GuiwuFormatting.swift in Sources */,
+				584B8CBBB92B9A2F18DC62FF /* GuiwuFormattingTests.swift in Sources */,
+				07657E7072446E98686F8740 /* Item.swift in Sources */,
+				5B224CB4B63D2D6A4B1DB719 /* ItemPresentation.swift in Sources */,
+				742A65AF74DA628344607E47 /* ItemRepository.swift in Sources */,
+				97E3E1AEF0A9010A37C7D84F /* ItemRepositoryTests.swift in Sources */,
+				A799DAE1B7EB74A130021395 /* ItemsStore.swift in Sources */,
+				3758F1D20F7CB99B8D4B3E6D /* ItemsStoreTests.swift in Sources */,
+				E7F9B18605868F744FA01D0A /* WidgetContentResolver.swift in Sources */,
+				4E0D9F66046B7552EEB32E2D /* WidgetContentResolverTests.swift in Sources */,
+				CBB9B5AF68EF048013F596DF /* WidgetSelectionStore.swift in Sources */,
+				4DD4267641437BA3B039BCE8 /* WidgetSelectionStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9100F4F4264FEBD072944C07 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DA0243633B4430EC736E168F /* GuiwuWidget */;
+			targetProxy = B787FEAC0028E48A486709B5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		030C1FC7C7CB011C34E94A15 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = GuiwuWidget/GuiwuWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GuiwuWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.karl.guiwu.widget;
+				PRODUCT_NAME = GuiwuWidget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		185638EE530E63BD9A6F6640 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.karl.guiwu.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		56CA5267FE9425A02DA3A838 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 5;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 235RU2HLL4;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GUIWU_APP_GROUP = 235RU2HLL4.com.karl.guiwu.shared;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.3.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		6EA88B52CC5AE572A42F0EF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = GuiwuWidget/GuiwuWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GuiwuWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.karl.guiwu.widget;
+				PRODUCT_NAME = GuiwuWidget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		785771FE69F19C4E9320FD93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.karl.guiwu.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8ECE0F4BDE0F8204232734D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GuiwuMac/GuiwuMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GuiwuMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.karl.guiwu;
+				PRODUCT_NAME = "物日";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A1BAE2D83FF563133FCAAF19 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GuiwuMac/GuiwuMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GuiwuMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.karl.guiwu;
+				PRODUCT_NAME = "物日";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		B852E8DA6EEB000E7A7E18FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 5;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 235RU2HLL4;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GUIWU_APP_GROUP = 235RU2HLL4.com.karl.guiwu.shared;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.3.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0E1EDE04DCC3DF00205AA5C7 /* Build configuration list for PBXProject "Guiwu" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56CA5267FE9425A02DA3A838 /* Debug */,
+				B852E8DA6EEB000E7A7E18FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		575E391AB7B2B1D92CF1BDFD /* Build configuration list for PBXNativeTarget "GuiwuTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				185638EE530E63BD9A6F6640 /* Debug */,
+				785771FE69F19C4E9320FD93 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7A613A5E3D32829C8E8538A2 /* Build configuration list for PBXNativeTarget "GuiwuMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8ECE0F4BDE0F8204232734D0 /* Debug */,
+				A1BAE2D83FF563133FCAAF19 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE092EE34A125F96B0652629 /* Build configuration list for PBXNativeTarget "GuiwuWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				030C1FC7C7CB011C34E94A15 /* Debug */,
+				6EA88B52CC5AE572A42F0EF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B76BBB6C7A0D0CAC6EC76BF7 /* Project object */;
+}
